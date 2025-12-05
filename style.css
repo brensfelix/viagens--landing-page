@@ -1,0 +1,132 @@
+:root {
+  --primary: #c47e35;
+  --primary-dark: #dca15d;
+  --neutral: #f2ecee;
+  --text-color: #2c2c2c;
+  --card-bg: #fff;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: var(--neutral);
+  color: var(--text-color);
+  line-height: 1.6;
+}
+
+nav {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  background-color: var(--card-bg);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 20px;
+  box-shadow: 0px 3px 7px rgba(0,0,0,0.1);
+  z-index: 1000;
+}
+
+nav .nav-brand {
+  font-size: 28px;
+  font-weight: bold;
+  color: var(--primary);
+  text-decoration: none;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 15px;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: var(--primary);
+  padding: 5px 10px;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+nav ul li a:hover {
+  background-color: var(--primary);
+  color: #fff;
+  border-radius: 5px;
+}
+
+.banner {
+  height: 400px;
+  background: url('https://images.unsplash.com/photo-1509228627152-5a43fefc9b03?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&w=1080') center/cover no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  margin-top: 60px;
+}
+
+.banner h1 {
+  color: #fff;
+  font-size: 36px;
+  background-color: rgba(0,0,0,0.4);
+  padding: 15px 25px;
+  border-radius: 5px;
+  text-align: center;
+}
+
+.section {
+  padding: 60px 20px;
+}
+
+.section h2 {
+  font-size: 28px;
+  margin-bottom: 20px;
+  color: var(--primary);
+}
+
+.cards {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.card {
+  background-color: var(--card-bg);
+  padding: 20px;
+  border-radius: 5px;
+  box-shadow: 1px 1px 10px rgba(0,0,0,0.1);
+  flex: 1;
+  min-width: 200px;
+  transition: transform 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+ul {
+  margin-top: 15px;
+  list-style: disc inside;
+}
+
+footer {
+  background-color: var(--card-bg);
+  text-align: center;
+  padding: 20px;
+  margin-top: 50px;
+}
+
+footer a {
+  color: var(--primary);
+  text-decoration: none;
+  display: inline-block;
+  margin-top: 10px;
+}
+
+footer a:hover {
+  text-decoration: underline;
+}
